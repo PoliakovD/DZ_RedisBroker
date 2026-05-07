@@ -1,0 +1,13 @@
+POST http://localhost:5007/api/Message
+Content-Type: application/json
+
+{
+  "text": "test"
+}
+###
+POST http://localhost:5007/api/RequestReply
+Content-Type: application/json
+
+{
+  "name": "test1"
+}
